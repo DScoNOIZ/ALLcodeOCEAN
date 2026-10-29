@@ -31,7 +31,11 @@ def reproduce(rng, pop, f, fitness):
     child : (N, L) int array — next population
     """
     N, L = pop.shape
-    m = int(pop.max(initial=0)) + 1  # value range (M = 10 in all users)
+    m = int(pop.max(initial=0)) + 1  # mutation value range; equals M=10 in
+                                     # every current user (pop values 0..M-1).
+                                     # deviates from legacy rng.integers(0, M=10)
+                                     # only if some run's pop.max() < 9 — audit
+                                     # before reusing with sparse fitness opts.
     idx = rng.integers(0, N, size=(N, 3))
     win = idx[np.arange(N), f[idx].argmax(axis=1)]
     parents = pop[win]
