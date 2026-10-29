@@ -22,6 +22,7 @@ ALLcodeOCEAN is a concept for a single planetary medium ("Ocean") where software
 | What E1-E10 actually do and show | [references/evidence-e1-e10.md](references/evidence-e1-e10.md) |
 | Defects, contradictions, overclaims found (with status) | [references/known-issues.md](references/known-issues.md) |
 | Real-world analogues and counter-evidence (with URLs) | [references/analogues.md](references/analogues.md) |
+| Link-ecosystem borrow map (deep-foundation/link-foundation, verified 2026-10-29) | [references/link-ecosystem.md](references/link-ecosystem.md) |
 | CC0, prior art, dates, trademark, privacy, licensing | [references/legal-and-provenance.md](references/legal-and-provenance.md) |
 | Conventions to respect when editing | [references/conventions.md](references/conventions.md) |
 | Proposed improvements | [references/improvement-roadmap.md](references/improvement-roadmap.md) |

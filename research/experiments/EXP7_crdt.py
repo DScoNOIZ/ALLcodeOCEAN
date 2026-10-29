@@ -17,7 +17,7 @@
  1) 10^4 случайных пар состояний: merge(a,b) == merge(b,a)   (коммутативность)
  2) 10^4 случайных троек:  merge(merge(a,b),c) == merge(a,merge(b,c)) (ассоциативность)
  3) 10^4 случайных состояний: merge(a,a) == a                (идемпотентность)
- 4) 2 реплики, 200 случайных операций в случайном порядке на каждой,
+ 4) 3 реплики, 200 случайных операций в случайном порядке на каждой,
     1000 сценариев: конечные состояния совпадают (eventual consistency).
 
 Версии: python 3.13.14, numpy 2.4.3. Seed master: 42.
@@ -27,7 +27,7 @@ import os
 
 SEED_MASTER = 42
 N_TESTS = 10**4
-N_REPLICAS = 2
+N_REPLICAS = 3  # live constant, used by scenario 4 below (was: dead N_REPLICAS=2 + local N_REPS=3)
 N_OPS = 200
 N_SCEN = 1000
 OUT = "results"
@@ -157,7 +157,6 @@ line("затем состояния обмениваются и сливаютс
 line("проверяем, что все реплики приходят к ОДНОМУ состоянию. %d сценариев, seed=%d"
      % (N_SCEN, SEED_MASTER))
 line("")
-N_REPS = 3
 for tname, new, apply_op, merge in [
         ("GCounter", lambda r: dict(), lambda o, r, e: gc_inc(o, r), gc_merge),
         ("GSet", lambda r: set(), lambda o, r, e: gs_add(o, e), gs_merge),
@@ -165,15 +164,15 @@ for tname, new, apply_op, merge in [
          ors_merge)]:
     converged = 0
     for _ in range(N_SCEN):
-        reps = [new(r) for r in range(N_REPS)]
+        reps = [new(r) for r in range(N_REPLICAS)]
         for _ in range(N_OPS):
-            r = int(rng.integers(0, N_REPS))
+            r = int(rng.integers(0, N_REPLICAS))
             e = int(rng.integers(0, 50))
             apply_op(reps[r], r, e)
         # каждый узел сливает состояния остальных в случайном порядке
         finals = []
-        for r in range(N_REPS):
-            order = list(range(N_REPS))
+        for r in range(N_REPLICAS):
+            order = list(range(N_REPLICAS))
             rng.shuffle(order)
             acc = reps[r]
             for o in order:

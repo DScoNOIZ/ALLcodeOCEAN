@@ -1,18 +1,18 @@
-# Known issues (findings from the 2026-10-26 review). Status key: PREPARED = fix written and validated on a separate branch, awaiting maintainer approval (not yet in the repo); OPEN-DECISION = author's call; OPEN = needs work.
+# Known issues (findings from the 2026-10-26 review). Status key: PREPARED = fix written and validated on a separate branch, awaiting maintainer approval (not yet in the repo); OPEN-DECISION = author's call; OPEN = needs work; FIXED = merged into main (with commit/PR ref). Statuses refreshed against working tree on 2026-10-29.
 
 ## A. Unambiguous defects
 | ID | Issue | Status |
 |---|---|---|
-| A1 | `ru/glossary.html`: `<dt>…</td>` (Amdahl) and `<td>` used instead of `<dd>` (Compromise) | PREPARED |
-| A2 | `ru/limits.html` lines ~83-86: `<li>…</td>` | PREPARED |
-| A3 | RU glossary typos: "клиентовwelcome", "Риissanена", "Пропускная способность / Пропускная способность (Throughput)" | PREPARED |
-| A4 | Duplicate RU glossary entry "Колмогоровская сложность K(x)" (kept the version with citations) | PREPARED |
-| A5 | Leaked internal line on scientist pages: "Справочно (факт-чек публикации): пакетов 50,5% / зависимостей 50,6%; ASCII-диапазоны токенов — 25,000-50,000 / 96-97% / 60-80% / 200-500 / ~80%." Added in commit 7575021 ("add missing numbers"); no other page or ledger entry references these numbers. Removed in RU and EN | PREPARED |
-| A6 | Calque "Торрент-фо-код" → "Торрент для кода" (RU), "Torrent-for-code" → "A torrent for code" (EN) | PREPARED |
-| A7 | Nonsense word "нашихвов" in the harmony slogan → "швов" (guess; EN mirror says "stitches") | PREPARED (flag the guess) |
-| A8 | Same sentence repeated twice on one page (philosophy RU/EN) | PREPARED |
+| A1 | `ru/glossary.html`: `<dt>…</td>` (Amdahl) and `<td>` used instead of `<dd>` (Compromise) | FIXED (merged 2026-10-28, PR #2 `f1f5f89`; verified absent in working tree) |
+| A2 | `ru/limits.html` lines ~83-86: `<li>…</td>` | FIXED (merged 2026-10-28, PR #2) |
+| A3 | RU glossary typos: "клиентовwelcome", "Риissanена", "Пропускная способность / Пропускная способность (Throughput)" | FIXED (merged 2026-10-28, PR #2) |
+| A4 | Duplicate RU glossary entry "Колмогоровская сложность K(x)" (kept the version with citations) | FIXED (merged 2026-10-28, PR #2) |
+| A5 | Leaked internal line on scientist pages: "Справочно (факт-чек публикации): пакетов 50,5% / зависимостей 50,6%; ASCII-диапазоны токенов — 25,000-50,000 / 96-97% / 60-80% / 200-500 / ~80%." Added in commit 7575021 ("add missing numbers"); no other page or ledger entry references these numbers. Removed in RU and EN | FIXED (merged 2026-10-28, PR #2) |
+| A6 | Calque "Торрент-фо-код" → "Торрент для кода" (RU), "Torrent-for-code" → "A torrent for code" (EN) | FIXED (merged 2026-10-28, PR #2). Follow-up: the corrected sentence is repeated verbatim on several pages — see B17 |
+| A7 | Nonsense word "нашихвов" in the harmony slogan → "швов" (guess; EN mirror says "stitches") | FIXED (merged 2026-10-28, PR #2; guess flagged) |
+| A8 | Same sentence repeated twice on one page (philosophy RU/EN) | PARTLY FIXED: EN cleaned by PR #2; RU repeats remain (`ru/filosofiya.html:45`, `:96`, `ru/uchenym.html:158`) |
 | A9 | RU glossary 44 terms vs EN 49 | OPEN |
-| A10 | Private file-system path in one ledger line of `OTCHETY/REPORT.md`: removed from the working tree on 2026-10-26. Git history still contains the old text (harmless local directory/user name; rewriting history is not recommended). Organization-name and private-wiki-path references remain in a few `OTCHETY/` files and in the two-date-chain sentence on the pages | PARTLY FIXED; remaining items OPEN-DECISION |
+| A10 | Private file-system path in one ledger line of `OTCHETY/REPORT.md`: removed from the working tree on 2026-10-26. Git history still contains the old text (harmless local directory/user name; rewriting history is not recommended). Organization-name and private-wiki-path references remain in a few `OTCHETY/` files and in the two-date-chain sentence on the pages | PARTLY FIXED; remaining items OPEN-DECISION (note: `OTCHETY/` exists in git history, not in the public working tree) |
 
 ## B. Content/logic problems (not changed; author's decision)
 | ID | Issue |
@@ -32,6 +32,16 @@
 | B13 | Literature claim: "100+ works", but the list has 47 items (1-40 external theory/mechanism sources, 41-47 internal working materials); sources include Wikipedia/GeeksforGeeks/blogs; no software-ecosystem analogues cited (see analogues.md). "Origin of materials" section does not say whether AI/agent tools were used (the repo contains an agent report board and role labels such as "Исполнитель: data_analyst") |
 | B14 | License compatibility of auto-assembled fragments (GPL/AGPL/MIT/proprietary) unaddressed; CC0 on the concept text does not license fragments |
 | B15 | Evolutionary core vs LLM synthesis: on benchmark studies Copilot beat GP (reported 85.2% vs 77.8% solved), and a 2025 PushGP vs GPT-4o comparison found no clear winner; the site does not argue why assembly beats on-the-fly generation |
+| B16 | `EXP6_gossip.py:51` push-pull generation mixing: `informed_new \|= informed_new[peers]` pulls from the same-round post-push state, so reported rounds (11.37±0.48 at n=10^5) are mildly optimistic vs Karp's synchronous model. Fixing changes published numbers AND `assets/charts/gossip.svg` — 2026-10-29 review by GLM (critic pass) |
 
 ## C. Intentionally left as is
 - The "harmony" slogan ("Гармония: атомы, не кирпичи…") on index/uchenym/etc.: inserted deliberately in commit e7f8678 ("per operator articulation (constraints preserved)"). A first review pass wanted to remove it everywhere; after tracing history it was kept. Only the exact in-page duplicate was removed. Tone mismatch in disclaimer/science paragraphs is a suggestion, not a defect.
+
+## D. New findings (2026-10-29 review, agents GLM + critics)
+- D1. `index.html:263` broken markup `не утекает.<  <strong>Госсектор` (stray `<`) — FIXED on branch `polish/borrow-research-2026-10-29`.
+- D2. sitemap.xml had 10/14 URLs (missing ru/limits.html, ru/glossary.html, en/limits.html, en/glossary.html) and all lastmod frozen at 2026-10-26 — FIXED on the same branch: 14 URLs, per-file lastmod taken from real git commit dates (no fabricated dates).
+- D3. Missing .gitignore; experiment `results/` was untracked-but-not-ignored — FIXED on the same branch (results/, __pycache__/).
+- D4. GA core copy-pasted across EXP2/3/4/10 — FIXED on the same branch: shared `research/experiments/_ga_core.py` (EXP2/3/10 migrated; EXP4 left in place — its elitism uses true fitness). Output identity verified: all EXP1-EXP10 stdout re-runs bit-identical vs pre-refactor baseline (EXP9 differs only in wall-clock line).
+- D5. EXP7 honesty mix: dead constant N_REPLICAS=2 vs live local N_REPS=3 vs docstring "2 реплики" vs report.md "3 реплики" — FIXED on the same branch: single live N_REPLICAS=3, docstring aligned; outputs unchanged.
+- D6. EXP8 stray alias `np_log` — FIXED on the same branch.
+- D7. Slogan "Торрент для кода…" repeated verbatim across pages (RU: vsem/uchenym/filosofiya + EN mirrors): looks like the harmony-slogan pattern; intent undocumented — OPEN-DECISION (see B17-style framing A6 follow-up).

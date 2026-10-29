@@ -54,6 +54,7 @@ def fitness(pop, lam):
     return (1.0 - lam) * slot_term(pop) + lam * pair_term(pop)
 
 def run_ga(lam, seed):
+    from _ga_core import reproduce  # shared core: same draw order, same numbers
     rng = np.random.default_rng(seed)
     pop = rng.integers(0, M, size=(N, L))
     best_corr_traj = np.zeros(G_MAX + 1)   # корректность лучшей особи
@@ -66,25 +67,8 @@ def run_ga(lam, seed):
             hit_gen = g
         if g == G_MAX:
             break
-        idx = rng.integers(0, N, size=(N, TOUR))
-        f3 = f[idx]
-        win = idx[np.arange(N), f3.argmax(axis=1)]
-        parents = pop[win]
-        child = np.empty_like(parents)
-        half = parents[: N // 2].copy()
-        other = parents[N // 2 :].copy()
-        use_cx = rng.random(N // 2) < P_C
-        for j in range(N // 2):
-            if use_cx[j]:
-                mask = rng.random(L) < 0.5
-                child[j] = np.where(mask, half[j], other[j])
-            else:
-                child[j] = half[j]
-            child[N // 2 + j] = other[j]
-        mut = rng.random((N, L)) < P_M
-        child[mut] = rng.integers(0, M, size=mut.sum())
-        child[np.argmin(fitness(child, lam))] = pop[np.argmax(f)]
-        pop = child
+        # --- селекция+кроссовер+мутация+элитизм (общее ядро _ga_core)
+        pop = reproduce(rng, pop, f, lambda p: fitness(p, lam))
     return best_corr_traj
 
 # Предварительно считаем все прогоны (по одному разу), чтобы и сводка, и трейсы,

@@ -101,30 +101,14 @@ def fit_plain(pop):
     return correct_mask(pop).mean(axis=1)
 
 def run_ga(fitfun, seed, N=N_POP, G=G_MAX):
+    from _ga_core import reproduce  # shared core: same draw order, same numbers
     rng2 = np.random.default_rng(seed)
     pop = rng2.integers(0, M, size=(N, L))
     for g in range(G + 1):
         f = fitfun(pop)
         if g == G:
             break
-        idx = rng2.integers(0, N, size=(N, 3))
-        win = idx[np.arange(N), f[idx].argmax(axis=1)]
-        parents = pop[win]
-        child = np.empty_like(parents)
-        half = parents[: N // 2].copy()
-        other = parents[N // 2 :].copy()
-        use_cx = rng2.random(N // 2) < 0.8
-        for j in range(N // 2):
-            if use_cx[j]:
-                mask = rng2.random(L) < 0.5
-                child[j] = np.where(mask, half[j], other[j])
-            else:
-                child[j] = half[j]
-            child[N // 2 + j] = other[j]
-        mut = rng2.random((N, L)) < 0.05
-        child[mut] = rng2.integers(0, M, size=mut.sum())
-        child[np.argmin(fitfun(child))] = pop[np.argmax(f)]
-        pop = child
+        pop = reproduce(rng2, pop, f, fitfun)
     return pop
 
 run_seeds = master.integers(0, 2**31, size=RUNS)

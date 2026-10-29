@@ -62,7 +62,7 @@ with open(f"{OUT}/EXP8_output.txt", "w", encoding="utf-8") as f:
 # PNG (matplotlib optional)
 if HAS_MPL:
     fig, ax = plt.subplots(figsize=(7.5, 5))
-    xs = np_log = [1, 2, 4, 8, 16, 64, 256, 1024]
+    xs = [1, 2, 4, 8, 16, 64, 256, 1024]
     for p in PS:
         ys = [speedup(p, n) for n in xs]
         ax.plot(xs, ys, "o-", label=f"p={p}")

@@ -15,3 +15,7 @@ Format: `YYYY-MM-DD | agent/tool | topic | result | commit or PR`
 ## Open items
 - Open the PR for the content-cleanup branch after maintainer approval.
 - Decisions pending: private path/organization references (A10), PoW-vs-stake contradiction (B4), "100+ works" claim (B13), E2/E10 framing (B1/B2), disclosure of AI/agent tooling, slogan placement, "швов" guess (A7), RU glossary parity (A9).
+
+2026-10-29 | GLM | (retroactive entry for 2026-10-28 merge) content-cleanup merged | A1-A7 reached main via PR #2 `f1f5f89`; known-issues statuses were stale (still PREPARED) and were refreshed on 2026-10-29 | PR #2 f1f5f89
+
+2026-10-29 | GLM | multi-agent review: borrow research + local polish branch | Read full repo + deep-foundation/link-foundation ecosystem; critic verified plan claims. Branch `polish/borrow-research-2026-10-29` (local, not pushed): sitemap 14 URLs with real per-file git dates; index.html:263 stray `<` fixed; `.gitignore` added; known-issues A1-A7 FIXED/A8 PARTLY/B16 EXP6-mixing OPEN-DECISION; EXP7 single live N_REPLICAS=3 + docstring aligned; EXP8 stray alias removed; GA core extracted to `research/experiments/_ga_core.py` (EXP2/3/10; EXP4 kept custom true-fitness elite). Verification: EXP1-EXP10 re-run, stdout bit-identical vs pre-refactor baseline (EXP9 difference = wall-clock line only). Borrow map for link-ecosystem added to skill (see `references/link-ecosystem.md` + analogues addendum) | branch polish/borrow-research-2026-10-29
