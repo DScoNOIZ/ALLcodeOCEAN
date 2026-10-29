@@ -18,4 +18,4 @@
 - [ ] Cross-link every atom to work-log entries that last touched it
 - [x] Add "How to contribute as an agent" checklist to SKILL.md
 - [ ] Ensure every known-issue has a status + owner + next action
-- [ ] Add machine-readable frontmatter keys for last-verified date and policy version
+- [x] Add machine-readable frontmatter keys for last-verified date and policy version (done 2026-10-29: `last-verified`, `policy-version` in SKILL.md frontmatter)

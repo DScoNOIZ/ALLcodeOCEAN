@@ -1,6 +1,8 @@
 ---
 name: ALLcodeOCEAN
 description: Sparse map, navigator skeleton and work log for the ALLcodeOCEAN / Code Ocean concept (planetary self-assembling software ecosystem of micro-fragments; repo DScoNOIZ/ALLcodeOCEAN, site dsconoiz.github.io/ALLcodeOCEAN). Acts as a Wikipedia-for-agents mini-map. Use this skill whenever a task mentions ALLcodeOCEAN, ALLcodeOCEAN, океан кода, lagoons, micro-fragments, the ALLcodeOCEAN site/repo/report, experiments E1-E10, EXP*.py, AGENT-REPORTS, its fact-check ledger, or its legal status (CC0, prior art, dates), or asks to continue, review, edit, translate, defend, or improve this project. Read it first so the concept does not have to be re-studied from scratch.
+last-verified: 2026-10-29
+policy-version: 2
 ---
 
 # ALLcodeOCEAN skill (agent entry point)
