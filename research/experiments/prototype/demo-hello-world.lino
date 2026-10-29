@@ -1,0 +1,19 @@
+# Demo fragment manifest (minimal, hand-verified .lino-style, per plankton_schema.md).
+# This is a PROTOTYPE demonstration; not a working code module; for design verification.
+
+1: (fragment-id: demo-hello-world)(type: fragment)
+2: (hash: 808609216c757e23b177c15d0f23c380a0da43c768c1dec67a9974643f91f0b6)(recorded: 2026-10-29)
+3: (license: CC0)(language: en)(primary-lang: ru)
+4: (author-family: ALLcodeOCEAN)
+5: (concept-family: plankton)(layer: micro)
+6: (interface:
+7:    (inputs: none)
+8:    (outputs: (text: "hello"))
+9:    (preconditions: (system: running))
+10:   (postconditions: (std-output: "hello")))
+11: (tests:
+12:    (run: pytest)(fixture-id: demo-fixture-001)(assertion-id: stdout-eq-hello))
+13: (size-bytes: 0)(mdl-length: 0)(cost-annotation: design-only)
+14: (trust-source: executable-test)(stake-claim: none-yet)(reputation: none-yet)
+15: (registry-entry-id: proto-demo-001)(version-str: 2026-10-29)
+16: (provenance-branch: polish/borrow-research-2026-10-29)
