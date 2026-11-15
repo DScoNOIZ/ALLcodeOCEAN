@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "ALLcodeOCEAN",
+  "project_id": "1a2070b3-cfad-446a-8a08-9ff21be1981c"
+}
