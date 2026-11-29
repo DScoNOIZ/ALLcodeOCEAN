@@ -1,6 +1,6 @@
 # What E1-E10 are (from research/report.md §0, verified numbers)
 
-Labels used by the site: [ДОКАЗАНО] proven, [ПРАВДОПОДОБНО] plausible, [НЕВОЗМОЖНО] impossible, [ОБЩЕИЗВЕСТНО] known.
+Labels used in the report (`research/report.md:17-26`, attributed Russian quotes): [ДОКАЗАНО] proven, [ПРАВДОПОДОБНО] plausible, [НЕВОЗМОЖНО] impossible, [ОБЩЕИЗВЕСТНО] known.
 
 | # | Setup | Reported result | Review note (see known-issues.md) |
 |---|---|---|---|

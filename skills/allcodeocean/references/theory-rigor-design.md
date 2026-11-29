@@ -18,7 +18,7 @@ Rows in schema order; `f`=fixtures, `t`=assertions, `x`=execution evidence, `st`
 
 **B2.** MDL-GA shortens 2.5x; BBH correlation 0.325 at λ=0.7 | model L=20 M=10, by construction | MDL 150.9→60.9; E3 λ=0.7: 0.325±0.109 | f: `EXP10_mdl.py`, `EXP3_epistasis.py` | t: values reproduce | x: `research/report.md:19,26,99,280`; circularity `evidence-e1-e10.md:9,16`, `known-issues.md:59` | st: VERIFIED-CONSTRUCTION (not real-world evidence; B14).
 
-**B3.** Report claims need model-level labels; never attach "proven" to simulations | E1-E10 report table, not site | labels in report; env note at claim point | f: `research/report.md:17-26` (E1 17, E10 26); site E1 `ru/uchenym.html:54`, E10 `:140` | t: attributed Russian report labels "[ДОКАЗАНО]" / "[ПРАВДОПОДОБНО]" / "[НЕВОЗМОЖНО]" / "[ОБЩЕИЗВЕСТНО]" at `research/report.md:17,19,25,26` | x: seed=42, Python 3.13.14/3.14.7, numpy 2.5.2 at `research/report.md:6,69,339-340`; EN site labels `[DOUVERD]/[PROBABLE]/[IMPOSSIBLE]/[COMMON]` not found | st: GAP (citation not found in current repo) for site-label claim; quotes are attributed report text.
+**B3.** Report claims need model-level labels; never attach "proven" to simulations | E1-E10 report table, not site | labels in report; env note at claim point | f: `research/report.md:17-26` (E1 17, E10 26); site E1 `ru/uchenym.html:54`, E10 `:140` | t: attributed Russian report labels "[ДОКАЗАНО]" / "[ПРАВДОПОДОБНО]" / "[НЕВОЗМОЖНО]" / "[ОБЩЕИЗВЕСТНО]" at `research/report.md:17,19,25,26` | x: seed=42, Python 3.13.14/3.14.7, numpy 2.4.3 at `research/report.md:6`, numpy 2.5.2 at `research/report.md:354`; EN site labels `[DOUVERD]/[PROBABLE]/[IMPOSSIBLE]/[COMMON]` not found | st: GAP (citation not found in current repo) for site-label claim; quotes are attributed report text.
 
 **B4.** Security entry requires economic stake, not PoW | RU canonical vs frozen EN | RU stake, EN PoW/PoS | f: `index.html:179` (root RU landing; no `ru/index.html`), `ru/limits.html:77`, `en/index.html:180`, `en/limits.html:80` | t: divergence check | x: EN PoW/PoS text at 180/80 | st: GAP (divergence unresolved); remedy = EN disclaimer citing RU canonical, not EN-sync.
 
@@ -53,8 +53,8 @@ Rows in schema order; `f`=fixtures, `t`=assertions, `x`=execution evidence, `st`
 - `SKILL.md:4-5`: `last-verified: 2026-10-29`, `policy-version: 2`.
 - Site: `sitemap.xml:4-57` (14 URLs, lastmod 5-57), `index.html:263`, `.gitignore:1-4` (`results/`, `__pycache__`).
 - Experiments: `_ga_core.py` (imported by `EXP2_GA.py:48`), EXP7 (`EXP7_crdt.py:30`, `N_REPLICAS = 3`), EXP8 (`EXP8_amdahl.py`, clean), `research/experiments/prototype/` (no root `prototype/`): 4 `.lino`, 4 `.sha256`, `fragment-register.txt`, `registry-prototype.py`; **four** fragments: demo-hello-world, cegis-max-xy, reminder-mom, rocket-mini-game (three at `6f112e1`).
-- Branch: `polish/borrow-research-2026-10-29`, local-only (remote: `master`, `sync/en-to-ru`), commit count and worktree state must be re-checked live before relying on this line (last verified: 7 commits ahead, clean). No secrets; no push.
-- Language: agent-facing atoms EN; historical work-log entries may contain attributed Russian quotes (`work-log.md` heading "## Открытые пункты" — "Open items").
+- Branch: `polish/borrow-research-2026-10-29`, local-only (remote: `master`, `sync/en-to-ru`), commit count and worktree state must be re-checked live before relying on this line (last verified: 8 commits ahead of `main`, clean at that check). No secrets; no push.
+- Language: agent-facing atoms EN; historical work-log entries may contain attributed Russian quotes (`work-log.md:15` heading `## Open items`).
 
 ## Honest limits (not hidden)
 

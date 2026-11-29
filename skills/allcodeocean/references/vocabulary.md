@@ -11,4 +11,4 @@
 - **Defensive prior art**, **Two-date chain**, **Working materials**, **Legal standing**: see legal-and-provenance.md.
 - **Sedimentary layers**: all versions retained for audit/reuse.
 
-Glossary quirks (RU vs EN): RU glossary had 44 terms vs EN 49 after fixes (parity gap, unresolved); EN has near-duplicate entries (Zero Excess ×2, Lookup vs Kademlia DHT).
+Glossary quirks (RU vs EN): Glossary parity: RU and EN each have 44 `<dt>` terms as of 2026-11-29 (A9 FIXED); EN has near-duplicate entries (Zero Excess ×2, Lookup vs Kademlia DHT).

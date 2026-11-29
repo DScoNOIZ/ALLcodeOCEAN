@@ -1,7 +1,7 @@
 ---
 name: ALLcodeOCEAN
 description: Sparse map, navigator skeleton and work log for the ALLcodeOCEAN / Code Ocean concept (planetary self-assembling software ecosystem of micro-fragments; repo DScoNOIZ/ALLcodeOCEAN, site dsconoiz.github.io/ALLcodeOCEAN). Acts as a Wikipedia-for-agents mini-map. Use this skill whenever a task mentions ALLcodeOCEAN, ALLcodeOCEAN, океан кода, lagoons, micro-fragments, the ALLcodeOCEAN site/repo/report, experiments E1-E10, EXP*.py, AGENT-REPORTS, its fact-check ledger, or its legal status (CC0, prior art, dates), or asks to continue, review, edit, translate, defend, or improve this project. Read it first so the concept does not have to be re-studied from scratch.
-last-verified: 2026-10-29
+last-verified: 2026-11-29
 policy-version: 2
 ---
 
@@ -29,7 +29,7 @@ ALLcodeOCEAN is a concept for a single planetary medium ("Ocean") where software
 | CC0, prior art, dates, trademark, privacy, licensing | [references/legal-and-provenance.md](references/legal-and-provenance.md) | 2026-10-26 (full-site review) |
 | Conventions to respect when editing | [references/conventions.md](references/conventions.md) | 2026-10-26 (skill policy update) |
 | Proposed improvements | [references/improvement-roadmap.md](references/improvement-roadmap.md) | 2026-10-26 (full-site review) |
-| Chronological public log of work on the project | [references/work-log.md](references/work-log.md) | 2026-10-29 (latest pre-existing entries) |
+| Chronological public log of work on the project | [references/work-log.md](references/work-log.md) | 2026-11-29 |
 | **Agent work reports (shared folder)** | [AGENT-REPORTS/](../AGENT-REPORTS/) | - |
 | **Agent report rules (what NOT to save)** | [AGENT-REPORTS/README.md](../AGENT-REPORTS/README.md) | - |
 
@@ -51,7 +51,7 @@ Statuses reflect the 2026-11-29 pass; each row follows the atom's own verificati
 | improvement-roadmap.md | fresh | frontmatter item added 2026-10-29 |
 | known-issues.md | fresh | statuses refreshed 2026-10-29; A8/D7 updated 2026-11-29 |
 | work-log.md | fresh | entries through 2026-10-29, appended 2026-11-29 |
-| AGENT-REPORTS | fresh | latest entry 2026-10-29, appended 2026-11-29 |
+| AGENT-REPORTS | fresh | latest entry 2026-11-29 |
 
 ## Language & development policy (critical)
 
