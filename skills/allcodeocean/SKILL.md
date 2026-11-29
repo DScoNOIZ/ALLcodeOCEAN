@@ -25,6 +25,7 @@ ALLcodeOCEAN is a concept for a single planetary medium ("Ocean") where software
 | Defects, contradictions, overclaims found (with status) | [references/known-issues.md](references/known-issues.md) | 2026-10-29 (status refresh; borrow-research pass) |
 | Real-world analogues and counter-evidence (with URLs) | [references/analogues.md](references/analogues.md) | 2026-10-29 (analogues addendum noted) |
 | Link-ecosystem borrow map (deep-foundation/link-foundation, verified 2026-10-29) | [references/link-ecosystem.md](references/link-ecosystem.md) | 2026-10-29 (borrow map added) |
+| Claim ledger / rigor design for B1-B15 and E1-E10 | [references/theory-rigor-design.md](references/theory-rigor-design.md) | 2026-11-29 |
 | CC0, prior art, dates, trademark, privacy, licensing | [references/legal-and-provenance.md](references/legal-and-provenance.md) | 2026-10-26 (full-site review) |
 | Conventions to respect when editing | [references/conventions.md](references/conventions.md) | 2026-10-26 (skill policy update) |
 | Proposed improvements | [references/improvement-roadmap.md](references/improvement-roadmap.md) | 2026-10-26 (full-site review) |
@@ -45,6 +46,7 @@ Statuses reflect the 2026-11-29 pass; each row follows the atom's own verificati
 | legal-and-provenance.md | stale | two-date chain dated 2026-10-26 |
 | analogues.md | needs-review | found 2026-10-26, "re-verify before quoting"; addendum verified 2026-10-29 |
 | link-ecosystem.md | fresh | verified by live fetch 2026-10-29 |
+| theory-rigor-design.md | fresh | built and citation-checked 2026-11-29 from backup DB blueprint |
 | conventions.md | stale | language policy dated 2026-10-26 |
 | improvement-roadmap.md | fresh | frontmatter item added 2026-10-29 |
 | known-issues.md | fresh | statuses refreshed 2026-10-29; A8/D7 updated 2026-11-29 |
