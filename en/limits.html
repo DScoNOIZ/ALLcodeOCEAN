@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ALLcodeOCEAN — Honest Limits & Risks</title>
+<title>ALLcodeOCEAN — Honest Limits &amp; Risks</title>
 <meta name="description" content="Honest limits of ALLcodeOCEAN: what is mathematically impossible, where heuristics apply, Sybil/fragment-garbage/legal-gap risks, and how the architecture mitigates them.">
 <meta name="theme-color" content="#0a1622">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/style.css">
 <meta property="og:type" content="website">
-<meta property="og:title" content="ALLcodeOCEAN — Honest Limits & Risks">
+<meta property="og:title" content="ALLcodeOCEAN — Honest Limits &amp; Risks">
 <meta property="og:description" content="Honest limits of ALLcodeOCEAN: what is mathematically impossible, where heuristics apply, Sybil/fragment-garbage/legal-gap risks, and how the architecture mitigates them.">
 <meta property="og:site_name" content="ALLcodeOCEAN">
 <meta property="og:locale" content="en_US">
@@ -49,8 +49,8 @@
   <table class="data">
     <thead><tr><th>Barrier</th><th>Result</th><th>Status</th><th>Consequence for the concept</th></tr></thead>
     <tbody>
-      <tr><td>Kolmogorov complexity K(x)</td><td>uncomputable (Solomonoff 1964; Li & Vitányi 2008)</td><td>Impossible</td><td>"Zero excess" is a heuristic (MDL), not a mathematical optimum. Absolute assembly minimality is unattainable.</td></tr>
-      <tr><td>No Free Lunch (Wolpert & Macready 1997)</td><td>no universal optimizer for all tasks</td><td>Impossible</td><td>ALLcodeOCEAN's strength is on the class of tasks with structure (low epistasis, clean interfaces).</td></tr>
+      <tr><td>Kolmogorov complexity K(x)</td><td>uncomputable (Solomonoff 1964; Li &amp; Vitányi 2008)</td><td>Impossible</td><td>"Zero excess" is a heuristic (MDL), not a mathematical optimum. Absolute assembly minimality is unattainable.</td></tr>
+      <tr><td>No Free Lunch (Wolpert &amp; Macready 1997)</td><td>no universal optimizer for all tasks</td><td>Impossible</td><td>ALLcodeOCEAN's strength is on the class of tasks with structure (low epistasis, clean interfaces).</td></tr>
       <tr><td>Amdahl's Law (Amdahl 1967)</td><td>speedup bounded by sequential fraction</td><td>Proven</td><td>Parallelism of assembly limited by coordination/verification (E8: p=0.99 → S(1024)=91.2).</td></tr>
       <tr><td>Halting Problem / Rice's Theorem</td><td>absolute error-freeness unattainable</td><td>Impossible</td><td>Attainable are tests on finite sets and verification of bounded properties (CEGIS soundness).</td></tr>
       <tr><td>Schema theorem ≠ GA convergence guarantee</td><td>expectation of schema growth ≠ dynamics equation</td><td>Caveat</td><td>Evolutionary search may stall; elitism and restarts mitigate but do not eliminate.</td></tr>
@@ -81,10 +81,11 @@
       <tr><td>Fragment garbage flood</td><td>Ocean fills with millions of low-quality/duplicate/malicious fragments; search slows, reputation dilutes</td><td>Medium / High</td><td>(1) Economic cost to publish fragment (stake); (2) Auto-eviction of zero-utility fragments (E10 MDL pressure); (3) Lagoons as filters; (4) Citation graph — only actually used fragments accrue weight.</td></tr>
       <tr><td>Verifier races</td><td>Different verifiers give contradictory verdicts on same fragment; consensus fails</td><td>Medium / Medium</td><td>Defined reference test suite; PBFT consensus on verification results; appeal via re-verification.</td></tr>
       <tr><td>Legal uncertainty of rights</td><td>Fragment author vs. assembler vs. user — who is liable for harm? Patent minefield.</td><td>High / High</td><td>(1) CC0 + defensive prior art (publication 2026-10-26); (2) Queue-of-rights: immutable rights history in CRDT; (3) Lagoons — full isolation for regulated sectors; (4) Concept author not operator/beneficiary.</td></tr>
-      <tr><td>Ego-cycle of over-fragmentation</td><td>System incentivises splitting to absurd micro-fragments (3-line functions); overhead exceeds gain</td><td>Low / Medium</td><td>MDL penalty in objective (cost); minimum economic quantum of publication; cost/benefit analysis at orchestrator level.</td></tr>
+      <tr><td>Ego-cycle of over-fragmentation</td><td>System incentivizes splitting to absurd micro-fragments (3-line functions); overhead exceeds gain</td><td>Low / Medium</td><td>MDL penalty in objective (cost); minimum economic quantum of publication; cost/benefit analysis at orchestrator level.</td></tr>
       <tr><td>Centralization via convenience</td><td>Convenient clients/indexes become de-facto center (like GitHub for git)</td><td>Medium / High</td><td>Open protocol; multiple clients; lagoons run autonomously; no API keys, no protocol-level rate limits.</td></tr>
     </tbody>
   </table>
+  <p style="font-size:.85rem;opacity:.75;margin-top:10px;">Note: this EN mirror is frozen. The canonical RU text (root index.html:179; ru/limits.html:77) frames Sybil defense as economic stake and/or reputation rather than energy-intensive PoW; the EN wording above is retained pending an author decision.</p>
 </section>
 
 <section id="what-we-dont-promise">
