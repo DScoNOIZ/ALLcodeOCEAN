@@ -1,0 +1,20 @@
+# CEGIS synthesized max(x,y) (verified experiment fragment)
+# Source: research/experiments/EXP9_cegis.py + report.md §E9 (verified stdout 820 candidates, 1 CEGIS iteration, 0 discrepancies on 1600-point grid, seed=42).
+# This is NOT a claim of universal synthesis; it is a verified framework fragment.
+
+1: (fragment-id: cegis-max-xy)(type: fragment)
+2: (hash: PLACEHOLDER-SHA256)
+3: (license: CC0)(language: en)(primary-lang: en)
+4: (author-family: ALLcodeOCEAN)
+5: (concept-family: plankton)(layer: function)
+6: (interface:
+7:    (inputs: (x: int)(y: int))
+8:    (outputs: (result: int))
+9:    (preconditions: (grammar-available: ite-comparator))
+10:   (postconditions: (result-eq-max-x-y: boolean)))
+11: (tests:
+12:    (run: pytest)(fixture-id: cegis-fixture-001)(assertion-id: max-grid-1600-points-zero-divergence))
+13: (size-bytes: 420)(mdl-length: 205)(cost-annotation: framework-only-not-scalable)
+14: (trust-source: executable-test)(stake-claim: none-yet)(reputation: none-yet)
+15: (registry-entry-id: proto-cegis-004)(version-str: 2026-10-29)
+16: (provenance-branch: polish/borrow-research-2026-10-29)

@@ -1,0 +1,21 @@
+# Reminder for mom (real scenario fragment)
+# Source: site ru/scenarios.html ("Напомни маме выпить таблетки, скажи мне, если забыла"); verified read 2026-10-29.
+# Category: everyday-person / micro-fragment / design-only (prototype only; not deployed)
+# Note: prototype-only; not a claim of universal builder or real-world deployment. See rigor_design.md.
+
+1: (fragment-id: reminder-mom)(type: fragment)
+2: (hash: PLACEHOLDER-SHA256)
+3: (license: CC0)(language: ru)(primary-lang: ru)(user-language-output: ru)
+4: (author-family: ALLcodeOCEAN)
+5: (concept-family: plankton)(layer: micro)
+6: (interface:
+7:    (inputs: (trigger-time: cron-string)(contact-method: push-notification))
+8:    (outputs: (reminder-text: localized-string)(escalation: conditional-alert))
+9:    (preconditions: (system-state: running))
+10:   (postconditions: (notification-sent: boolean)(ack-required: conditional)))
+11: (tests:
+12:    (run: pytest)(fixture-id: reminder-fixture-001)(assertion-id: notification-fired-at-time))
+13: (size-bytes: 312)(mdl-length: 142)(cost-annotation: design-only)
+14: (trust-source: executable-test)(stake-claim: none-yet)(reputation: none-yet)
+15: (registry-entry-id: proto-reminder-002)(version-str: 2026-10-29)
+16: (provenance-branch: polish/borrow-research-2026-10-29)
