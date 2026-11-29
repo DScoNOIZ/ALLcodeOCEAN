@@ -12,7 +12,7 @@
 | A6 | FIXED | agent | none (PR #2 merged) |
 | A7 | FIXED | agent | none (PR #2 merged) |
 | A8 | FIXED | agent | none (RU duplicates removed on branch) |
-| A9 | OPEN | agent | add missing RU glossary terms (44 vs EN 49) |
+| A9 | FIXED | agent | none (verified 2026-11-29: RU and EN glossaries each have 44 `<dt>` terms) |
 | A10 | PARTLY FIXED | agent | escalate residual org-name/path references to author |
 | B1 | OPEN-DECISION | author | reframe E2 headline against real 10^20 space |
 | B2 | OPEN-DECISION | author | reframe E3/E10 built-in results |
@@ -46,10 +46,10 @@
 | A3 | RU glossary typos: "клиентовwelcome", "Риissanена", "Пропускная способность / Пропускная способность (Throughput)" | FIXED (merged 2026-10-28, PR #2) |
 | A4 | Duplicate RU glossary entry "Колмогоровская сложность K(x)" (kept the version with citations) | FIXED (merged 2026-10-28, PR #2) |
 | A5 | Leaked internal line on scientist pages: "Справочно (факт-чек публикации): пакетов 50,5% / зависимостей 50,6%; ASCII-диапазоны токенов — 25,000-50,000 / 96-97% / 60-80% / 200-500 / ~80%." Added in commit 7575021 ("add missing numbers"); no other page or ledger entry references these numbers. Removed in RU and EN | FIXED (merged 2026-10-28, PR #2) |
-| A6 | Calque "Торрент-фо-код" → "Торрент для кода" (RU), "Torrent-for-code" → "A torrent for code" (EN) | FIXED (merged 2026-10-28, PR #2). Follow-up: the corrected sentence is repeated verbatim on several pages — see B17 |
+| A6 | Calque "Торрент-фо-код" → "Торрент для кода" (RU), "Torrent-for-code" → "A torrent for code" (EN) | FIXED (merged 2026-10-28, PR #2). Follow-up: the corrected sentence is repeated verbatim on several pages — A6 follow-up |
 | A7 | Nonsense word "нашихвов" in the harmony slogan → "швов" (guess; EN mirror says "stitches") | FIXED (merged 2026-10-28, PR #2; guess flagged) |
 | A8 | Same sentence repeated twice on one page (philosophy RU/EN) | FIXED: EN cleaned by PR #2; RU trailing duplicates removed 2026-11-29 (`ru/filosofiya.html:96`, `ru/uchenym.html:158`); first occurrence kept at `ru/filosofiya.html:45` |
-| A9 | RU glossary 44 terms vs EN 49 | OPEN |
+| A9 | RU/EN glossary parity (previously 44 vs 49) | FIXED: verified 2026-11-29 that `ru/glossary.html` and `en/glossary.html` each contain 44 `<dt>` terms (no parity gap in the current tree) |
 | A10 | Private file-system path in one ledger line of `OTCHETY/REPORT.md`: removed from the working tree on 2026-10-26. Git history still contains the old text (harmless local directory/user name; rewriting history is not recommended). Organization-name and private-wiki-path references remain in a few `OTCHETY/` files and in the two-date-chain sentence on the pages | PARTLY FIXED; remaining items OPEN-DECISION (note: `OTCHETY/` exists in git history, not in the public working tree) |
 
 ## B. Content/logic problems (not changed; author's decision)
@@ -70,9 +70,9 @@
 | B13 | Literature claim: "100+ works", but the list has 47 items (1-40 external theory/mechanism sources, 41-47 internal working materials); sources include Wikipedia/GeeksforGeeks/blogs; no software-ecosystem analogues cited (see analogues.md). "Origin of materials" section does not say whether AI/agent tools were used (the repo contains an agent report board and role labels such as "Исполнитель: data_analyst") |
 | B14 | License compatibility of auto-assembled fragments (GPL/AGPL/MIT/proprietary) unaddressed; CC0 on the concept text does not license fragments |
 | B15 | Evolutionary core vs LLM synthesis: on benchmark studies Copilot beat GP (reported 85.2% vs 77.8% solved), and a 2025 PushGP vs GPT-4o comparison found no clear winner; the site does not argue why assembly beats on-the-fly generation |
-| B16 | `EXP6_gossip.py:51` push-pull generation mixing: `informed_new \|= informed_new[peers]` pulls from the same-round post-push state, so reported rounds (11.37±0.48 at n=10^5) are mildly optimistic vs Karp's synchronous model. Fixing changes published numbers AND `assets/charts/gossip.svg` | OPEN-DECISION |
+| B16 | `EXP6_gossip.py:51` push-pull generation mixing: `informed_new \|= informed_new[peers]` pulls from the same-round post-push state, so reported rounds (11.37±0.48 at n=10^5) are optimistic vs Karp's synchronous model. Same-seed synchronous control gives 14.10±0.54 at n=10^5 (~19% optimistic); mean/log3 n is 1.35, not 1.08. Fixing changes published numbers AND `assets/charts/gossip.svg` | OPEN-DECISION |
 
-B16 — Status: OPEN-DECISION | Owner: author | Next action: decide whether to fix EXP6 generation-mixing and republish 11.37±0.48 + gossip.svg
+B16 — Status: OPEN-DECISION | Owner: author | Next action: decide whether to fix EXP6 generation-mixing and republish 11.37±0.48 + gossip.svg; chart `assets/charts/gossip.svg` must also be republished if the author chooses to fix; synchronous same-seed control: 14.10±0.54 at n=10^5 (~19% optimistic), mean/log3 n 1.35, not 1.08
 
 ## C. Intentionally left as is
 - The "harmony" slogan ("Гармония: атомы, не кирпичи…") on index/uchenym/etc.: inserted deliberately in commit e7f8678 ("per operator articulation (constraints preserved)"). A first review pass wanted to remove it everywhere; after tracing history it was kept. Only the exact in-page duplicate was removed. Tone mismatch in disclaimer/science paragraphs is a suggestion, not a defect.
@@ -84,5 +84,5 @@ B16 — Status: OPEN-DECISION | Owner: author | Next action: decide whether to f
 - D4. GA core copy-pasted across EXP2/3/4/10 — FIXED on the same branch: shared `research/experiments/_ga_core.py` (EXP2/3/10 migrated; EXP4 left in place — its elitism uses true fitness). Output identity verified: all EXP1-EXP10 stdout re-runs bit-identical vs pre-refactor baseline (EXP9 differs only in wall-clock line).
 - D5. EXP7 honesty mix: dead constant N_REPLICAS=2 vs live local N_REPS=3 vs docstring "2 реплики" vs report.md "3 реплики" — FIXED on the same branch: single live N_REPLICAS=3, docstring aligned; outputs unchanged.
 - D6. EXP8 stray alias `np_log` — FIXED on the same branch.
-- D7. Slogan "Торрент для кода…" repeated verbatim across pages (RU: vsem/uchenym/filosofiya + EN mirrors): looks like the harmony-slogan pattern; intent undocumented — OPEN-DECISION (see B17-style framing A6 follow-up).
+- D7. Slogan "Торрент для кода…" repeated verbatim across pages (RU: vsem/uchenym/filosofiya + EN mirrors): looks like the harmony-slogan pattern; intent undocumented — OPEN-DECISION (A6 follow-up).
   Status: OPEN-DECISION; Owner: author; Next action: decide slogan placement.

@@ -37,8 +37,10 @@ superseded by doublets-rs).
 `meta-language` (agent-memory workspace, Rust+JS parity project of the link-foundation family):
 self-describing links network, .lino serialization, sha256 source registers, executable
 requirement-ledger discipline ("no skipped tests or plans presented as evidence").
-Status: crates/npm published, ~870 test files; formal acceptance (issue-195) FAIL 0/459 as of
-commit 5bdf99dc 2026-10-16 — treat as prototype, not as proven infra.
+Status: crates/npm published, ~870 test files; formal acceptance (issue-195) FAIL 80/461
+(`meta-language/docs/issue-195-requirement-ledger.md:10`, local HEAD `cdf2bbd`, re-checked
+2026-11-29; the earlier figure tied to commit 5bdf99dc on 2026-10-16 is not verifiable
+in the local clone) — treat as prototype, not as proven infra.
 
 ## If prototype phase 1 starts (roadmap item 10), the thin-slice stack
 
