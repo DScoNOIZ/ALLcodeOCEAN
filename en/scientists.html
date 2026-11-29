@@ -76,12 +76,12 @@
     <li><strong>Sizing per Goldberg–Deb–Clark [proven in the accepted noise model].</strong> N_s = 2cκσ²_M/d², where c is the square of the one-sided normal deviate: for a tolerable decision error α = 0.05 we have z = 1.645, c = z² ≈ 2.71. The empirical success threshold N* = 50–100 against the theoretical estimate 173.19 (at σ_M/d = 4): the theory leaves a margin, the empirics are more modest — the discrepancy is explainable by elitism on true fitness.</li>
   </ul>
   <h3>Numerical results (seed = 42, reproducible)</h3>
-  <p><strong>E2 — GA convergence</strong> (L=20, M=10): success 30/30 at N ∈ {50, 100, 200}; the first hit of the optimum in generation 38.7 / 25.3 / 20.6 (mean). The budget ≈ N·G = 2·10⁴ evaluations against 10¹⁰¹ of enumeration — the GA examines a fraction ≈10⁻⁹⁷ of the space and does not work by enumeration.</p>
+  <p><strong>E2 — GA convergence</strong> (model landscape; plausible) (L=20, M=10): success 30/30 at N ∈ {50, 100, 200}; the first hit of the optimum in generation 38.7 / 25.3 / 20.6 (mean). The budget ≈ N·G = 2·10⁴ evaluations against 10²⁰ model-space combinations — the GA does not work by enumeration.</p>
   <figure style="margin:18px 0;">
     <img src="../assets/charts/ga.svg" alt="E2: convergence of the genetic algorithm" style="width:100%;max-width:720px;display:block;margin:0 auto;border-radius:12px;border:1px solid var(--border);">
     <figcaption style="text-align:center;color:var(--text-dim);font-size:0.85rem;margin-top:8px;">Fig. 1. The larger the population, the earlier the solution is found; all 30 runs succeed.</figcaption>
   </figure>
-  <p><strong>E3 — epistasis:</strong> at a fraction of pairwise interactions λ ≤ 0.3 the correctness is 1.0; at λ = 0.7 it falls to 0.325 (0/30 reach the optimum). This justifies the requirement of "clean interfaces" between fragments.</p>
+  <p><strong>E3 — epistasis:</strong> (model landscape; plausible) at a fraction of pairwise interactions λ ≤ 0.3 the correctness is 1.0; at λ = 0.7 it falls to 0.325 (0/30 reach the optimum). This justifies the requirement of "clean interfaces" between fragments.</p>
   <figure style="margin:18px 0;">
     <img src="../assets/charts/epistasis.svg" alt="E3: the effect of fragment coupling on correctness" style="width:100%;max-width:720px;display:block;margin:0 auto;border-radius:12px;border:1px solid var(--border);">
     <figcaption style="text-align:center;color:var(--text-dim);font-size:0.85rem;margin-top:8px;">Fig. 2. The method works while the fragments are weakly coupled — hence the requirement of clean interfaces.</figcaption>
