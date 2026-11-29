@@ -36,7 +36,7 @@
 | D4 | FIXED (branch) | agent | none (branch fix) |
 | D5 | FIXED (branch) | agent | none (branch fix) |
 | D6 | FIXED (branch) | agent | none (branch fix) |
-| D7 | OPEN-DECISION | author | decide slogan placement |
+| D7 | RESOLVED | operator | none (resolved 2026-11-29: kept once per language on for-everyone pages, removed from scientists/philosophy) |
 
 ## A. Unambiguous defects
 | ID | Issue | Status |
@@ -46,7 +46,7 @@
 | A3 | RU glossary typos: "клиентовwelcome", "Риissanена", "Пропускная способность / Пропускная способность (Throughput)" | FIXED (merged 2026-10-28, PR #2) |
 | A4 | Duplicate RU glossary entry "Колмогоровская сложность K(x)" (kept the version with citations) | FIXED (merged 2026-10-28, PR #2) |
 | A5 | Leaked internal line on scientist pages: "Справочно (факт-чек публикации): пакетов 50,5% / зависимостей 50,6%; ASCII-диапазоны токенов — 25,000-50,000 / 96-97% / 60-80% / 200-500 / ~80%." Added in commit 7575021 ("add missing numbers"); no other page or ledger entry references these numbers. Removed in RU and EN | FIXED (merged 2026-10-28, PR #2) |
-| A6 | Calque "Торрент-фо-код" → "Торрент для кода" (RU), "Torrent-for-code" → "A torrent for code" (EN) | FIXED (merged 2026-10-28, PR #2). Follow-up: the corrected sentence is repeated verbatim on several pages — A6 follow-up |
+| A6 | Calque "Торрент-фо-код" → "Торрент для кода" (RU), "Torrent-for-code" → "A torrent for code" (EN) | FIXED (merged 2026-10-28, PR #2). Follow-up repetition resolved 2026-11-29 by operator decision (D7): one instance per language kept on the for-everyone pages; removed from the scientists/philosophy pages |
 | A7 | Nonsense word "нашихвов" in the harmony slogan → "швов" (guess; EN mirror says "stitches") | FIXED (merged 2026-10-28, PR #2; guess flagged) |
 | A8 | Same sentence repeated twice on one page (philosophy RU/EN) | FIXED: EN cleaned by PR #2; RU trailing duplicates removed 2026-11-29 (`ru/filosofiya.html:96`, `ru/uchenym.html:158`); first occurrence kept at `ru/filosofiya.html:45` |
 | A9 | RU/EN glossary parity (previously 44 vs 49) | FIXED: verified 2026-11-29 that `ru/glossary.html` and `en/glossary.html` each contain 44 `<dt>` terms (no parity gap in the current tree) |
@@ -84,5 +84,5 @@ B16 — Status: OPEN-DECISION | Owner: author | Next action: decide whether to f
 - D4. GA core copy-pasted across EXP2/3/4/10 — FIXED on the same branch: shared `research/experiments/_ga_core.py` (EXP2/3/10 migrated; EXP4 left in place — its elitism uses true fitness). Output identity verified: all EXP1-EXP10 stdout re-runs bit-identical vs pre-refactor baseline (EXP9 differs only in wall-clock line).
 - D5. EXP7 honesty mix: dead constant N_REPLICAS=2 vs live local N_REPS=3 vs docstring "2 реплики" vs report.md "3 реплики" — FIXED on the same branch: single live N_REPLICAS=3, docstring aligned; outputs unchanged.
 - D6. EXP8 stray alias `np_log` — FIXED on the same branch.
-- D7. Slogan "Торрент для кода…" repeated verbatim across pages (RU: vsem/uchenym/filosofiya + EN mirrors): looks like the harmony-slogan pattern; intent undocumented — OPEN-DECISION (A6 follow-up).
-  Status: OPEN-DECISION; Owner: author; Next action: decide slogan placement.
+- D7. Slogan "Торрент для кода…" repeated verbatim across pages (RU: vsem/uchenym/filosofiya + EN mirrors): looks like the harmony-slogan pattern; intent undocumented — RESOLVED by operator decision 2026-11-29: the metaphor is good and stays, but verbatim repetition must go. Kept exactly one instance per language on the for-everyone pages (ru/vsem.html:64, en/for-everyone.html:67); removed from ru/uchenym.html:50, ru/filosofiya.html:63, en/scientists.html:53, en/philosophy.html:66; surrounding paragraph text preserved (A6 follow-up).
+  Status: RESOLVED; Owner: operator; Next action: none (D7 repetition removed 2026-11-29).

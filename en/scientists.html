@@ -50,7 +50,7 @@
   <p><strong>Problem statement.</strong> Given a task T with the specification Spec(T). It is required to find:</p>
   <div class="formula">argmin<sub>S ⊆ ℱ</sub>&nbsp;&nbsp;Φ(S) = α·Err(S, Spec(T)) + β·cost(p(S)) + γ·incomp(S)</div>
   <p>where Err is the mismatch to the specification (failed tests), cost is the complete resource footprint of the program: size, running time, memory, network traffic, energy (an implementation of the principles of "zero excess" and resource responsibility), incomp — conflicts of interfaces; α ≫ β, γ by default. Constraints: typability of the assembly, pairwise compatibility of interfaces, a budget cost(p) ≤ B. The presence of cost in the objective function means that <strong>evolutionary selection cuts off wasteful combinations automatically</strong>: optimization is built into the mechanism of selection, rather than being a separate "when it pinches" stage.</p>
-  <p><strong>A remark on complexity.</strong> The search space is 2<sup>N_F</sup> subsets. At N_F ~ 10⁶ an exact solution by enumeration is impossible. Granularity: plankton (micro-fragments) → schools of fish (functions/modules) → islands (packages/apps) → ecosystems (stacks) — NO rigid gradation. Torrent-for-code at the micro-level: P2P, take exactly what you need, no excess traffic.</p>
+  <p><strong>A remark on complexity.</strong> The search space is 2<sup>N_F</sup> subsets. At N_F ~ 10⁶ an exact solution by enumeration is impossible. Granularity: plankton (micro-fragments) → schools of fish (functions/modules) → islands (packages/apps) → ecosystems (stacks) — NO rigid gradation.</p>
 </section>
 
 <section id="evidence">
