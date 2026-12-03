@@ -14,8 +14,8 @@
 ## Skill-as-Wikipedia improvements (2026-10-26)
 
 - [x] Sync full local skill atoms to repo (policy + checklist pushed 2026-10-26)
-- [ ] Add short "status of each atom" table in SKILL.md (fresh / stale / needs review)
-- [ ] Cross-link every atom to work-log entries that last touched it
+- [x] Add short "status of each atom" table in SKILL.md (fresh / stale / needs review) — done 2026-11-29
+- [x] Cross-link every atom to work-log entries that last touched it — done 2026-11-29 ("Last work-log entry" column)
 - [x] Add "How to contribute as an agent" checklist to SKILL.md
-- [ ] Ensure every known-issue has a status + owner + next action
-- [ ] Add machine-readable frontmatter keys for last-verified date and policy version
+- [x] Ensure every known-issue has a status + owner + next action — done 2026-11-29 (issue status index)
+- [x] Add machine-readable frontmatter keys for last-verified date and policy version (done 2026-10-29: `last-verified`, `policy-version` in SKILL.md frontmatter)

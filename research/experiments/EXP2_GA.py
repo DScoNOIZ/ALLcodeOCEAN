@@ -45,6 +45,7 @@ with open(f"{OUT}/EXP2_target.csv", "w") as f:
     f.write(f"{L},{M},{','.join(map(str, target))}\n")
 
 # ---------------------------------------------------------------- GA
+from _ga_core import reproduce  # shared core: same draw order, same numbers
 def fitness(pop):
     # pop: (N, L) int -> доля совпавших слотов (0..1)
     return (pop == target).mean(axis=1)
@@ -64,30 +65,8 @@ def run_ga(N, seed, track=True):
             hit_gen = g
         if g == G_MAX:
             break
-        # --- турнирная селекция (k=3)
-        idx = rng.integers(0, N, size=(N, TOUR))
-        f3 = f[idx]
-        win = idx[np.arange(N), f3.argmax(axis=1)]
-        parents = pop[win]
-        # --- равномерный кроссовер с вероятностью p_c
-        child = np.empty_like(parents)
-        half = parents[: N // 2].copy()
-        other = parents[N // 2 :].copy()
-        # склеиваем попарно: child[j] = half[j] или other[j]
-        use_cx = rng.random(N // 2) < P_C
-        for j in range(N // 2):
-            if use_cx[j]:
-                mask = rng.random(L) < 0.5
-                child[j] = np.where(mask, half[j], other[j])
-            else:
-                child[j] = half[j]
-            child[N // 2 + j] = other[j]
-        # --- мутация
-        mut = rng.random((N, L)) < P_M
-        child[mut] = rng.integers(0, M, size=mut.sum())
-        # --- элитизм: лучший родитель выживает
-        child[np.argmin(fitness(child))] = pop[np.argmax(f)]
-        pop = child
+        # --- селекция+кроссовер+мутация+элитизм (общее ядро _ga_core)
+        pop = reproduce(rng, pop, f, fitness)
     f = fitness(pop)
     return best_traj, mean_traj, f.max() >= 1.0 - 1e-12, hit_gen
 

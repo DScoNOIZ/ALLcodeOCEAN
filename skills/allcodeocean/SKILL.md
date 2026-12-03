@@ -1,6 +1,8 @@
 ---
 name: ALLcodeOCEAN
 description: Sparse map, navigator skeleton and work log for the ALLcodeOCEAN / Code Ocean concept (planetary self-assembling software ecosystem of micro-fragments; repo DScoNOIZ/ALLcodeOCEAN, site dsconoiz.github.io/ALLcodeOCEAN). Acts as a Wikipedia-for-agents mini-map. Use this skill whenever a task mentions ALLcodeOCEAN, ALLcodeOCEAN, океан кода, lagoons, micro-fragments, the ALLcodeOCEAN site/repo/report, experiments E1-E10, EXP*.py, AGENT-REPORTS, its fact-check ledger, or its legal status (CC0, prior art, dates), or asks to continue, review, edit, translate, defend, or improve this project. Read it first so the concept does not have to be re-studied from scratch.
+last-verified: 2026-11-29
+policy-version: 2
 ---
 
 # ALLcodeOCEAN skill (agent entry point)
@@ -8,26 +10,48 @@ description: Sparse map, navigator skeleton and work log for the ALLcodeOCEAN / 
 This skill is the **Wikipedia-for-agents** of the project: a sparse, atomic, fully interlinked mini-map + navigator skeleton + progress log.  
 Goal: orient in ~2 minutes, then open only the needed atoms. Never re-study the whole project from scratch.
 
-Facts last verified against the repo and site on 2026-10-26.
+Facts last verified against the repo and site on 2026-10-26; atom-level statuses refreshed on 2026-11-29.
 
 ## One-paragraph summary
 ALLcodeOCEAN is a concept for a single planetary medium ("Ocean") where software exists as tiny, content-addressed, tested, resource-annotated **fragments** ("plankton"). A swarm of narrow agents assembles programs from fragments by evolutionary search under an objective Φ(S)=α·Err+β·cost+γ·incomp with an MDL "zero excess" pressure. Discovery runs on Kademlia DHT, updates on gossip, the registry on CRDTs, trust on executable tests + citation-graph reputation + economic stake. Organizations/states keep closed **lagoons** with selective bridges. The site is published as defensive prior art under CC0.
 
 ## Atom index (read what you need)
-| Need | File |
-|---|---|
-| Core idea, pipeline, architecture, scenarios | [references/concept.md](references/concept.md) |
-| Terms (fragment, lagoon, bridge, Φ, stake, ...) | [references/vocabulary.md](references/vocabulary.md) |
-| Where everything lives in the repo | [references/repo-map.md](references/repo-map.md) |
-| What E1-E10 actually do and show | [references/evidence-e1-e10.md](references/evidence-e1-e10.md) |
-| Defects, contradictions, overclaims found (with status) | [references/known-issues.md](references/known-issues.md) |
-| Real-world analogues and counter-evidence (with URLs) | [references/analogues.md](references/analogues.md) |
-| CC0, prior art, dates, trademark, privacy, licensing | [references/legal-and-provenance.md](references/legal-and-provenance.md) |
-| Conventions to respect when editing | [references/conventions.md](references/conventions.md) |
-| Proposed improvements | [references/improvement-roadmap.md](references/improvement-roadmap.md) |
-| Chronological public log of work on the project | [references/work-log.md](references/work-log.md) |
-| **Agent work reports (shared folder)** | [AGENT-REPORTS/](../AGENT-REPORTS/) |
-| **Agent report rules (what NOT to save)** | [AGENT-REPORTS/README.md](../AGENT-REPORTS/README.md) |
+| Need | File | Last work-log entry |
+|---|---|---|
+| Core idea, pipeline, architecture, scenarios | [references/concept.md](references/concept.md) | - |
+| Terms (fragment, lagoon, bridge, Φ, stake, ...) | [references/vocabulary.md](references/vocabulary.md) | - |
+| Where everything lives in the repo | [references/repo-map.md](references/repo-map.md) | - |
+| What E1-E10 actually do and show | [references/evidence-e1-e10.md](references/evidence-e1-e10.md) | 2026-10-26 (full-site review) |
+| Defects, contradictions, overclaims found (with status) | [references/known-issues.md](references/known-issues.md) | 2026-10-29 (status refresh; borrow-research pass) |
+| Real-world analogues and counter-evidence (with URLs) | [references/analogues.md](references/analogues.md) | 2026-10-29 (analogues addendum noted) |
+| Link-ecosystem borrow map (deep-foundation/link-foundation, verified 2026-10-29) | [references/link-ecosystem.md](references/link-ecosystem.md) | 2026-10-29 (borrow map added) |
+| Claim ledger / rigor design for B1-B15 and E1-E10 | [references/theory-rigor-design.md](references/theory-rigor-design.md) | 2026-11-29 |
+| CC0, prior art, dates, trademark, privacy, licensing | [references/legal-and-provenance.md](references/legal-and-provenance.md) | 2026-10-26 (full-site review) |
+| Conventions to respect when editing | [references/conventions.md](references/conventions.md) | 2026-10-26 (skill policy update) |
+| Proposed improvements | [references/improvement-roadmap.md](references/improvement-roadmap.md) | 2026-10-26 (full-site review) |
+| Chronological public log of work on the project | [references/work-log.md](references/work-log.md) | 2026-11-29 |
+| **Agent work reports (shared folder)** | [AGENT-REPORTS/](../AGENT-REPORTS/) | - |
+| **Agent report rules (what NOT to save)** | [AGENT-REPORTS/README.md](../AGENT-REPORTS/README.md) | - |
+
+## Atom status (2026-11-29 pass)
+
+Statuses reflect the 2026-11-29 pass; each row follows the atom's own verification/date line (no inferred dates).
+
+| Atom | Status | Basis |
+|---|---|---|
+| concept.md | needs-review | no verification date recorded in the atom |
+| vocabulary.md | needs-review | no verification date; A9 parity gap unresolved |
+| repo-map.md | stale | commit history frozen at 2026-10-24 ("at time of review") |
+| evidence-e1-e10.md | stale | reproduction facts dated 2026-10-26 |
+| legal-and-provenance.md | stale | two-date chain dated 2026-10-26 |
+| analogues.md | needs-review | found 2026-10-26, "re-verify before quoting"; addendum verified 2026-10-29 |
+| link-ecosystem.md | fresh | verified by live fetch 2026-10-29 |
+| theory-rigor-design.md | fresh | built and citation-checked 2026-11-29 from backup DB blueprint |
+| conventions.md | stale | language policy dated 2026-10-26 |
+| improvement-roadmap.md | fresh | frontmatter item added 2026-10-29 |
+| known-issues.md | fresh | statuses refreshed 2026-10-29; A8/D7 updated 2026-11-29 |
+| work-log.md | fresh | entries through 2026-10-29, appended 2026-11-29 |
+| AGENT-REPORTS | fresh | latest entry 2026-11-29 |
 
 ## Language & development policy (critical)
 

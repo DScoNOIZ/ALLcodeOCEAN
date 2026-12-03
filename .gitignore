@@ -1,0 +1,6 @@
+# Experiment runtime output (reproducible with seed=42; not part of the concept)
+results/
+__pycache__/
+*.pyc
+.beads/
+.beads.gate.lock

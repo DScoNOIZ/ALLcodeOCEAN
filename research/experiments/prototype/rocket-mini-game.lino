@@ -1,0 +1,20 @@
+# Small rocket game (real scenario fragment)
+# Source: site ru/scenarios.html ("Хочу игру про ракету"); verified read 2026-10-29.
+# Prototype-only; design-level demonstration. Not a universal builder claim.
+
+1: (fragment-id: rocket-mini-game)(type: fragment)
+2: (hash: PLACEHOLDER-SHA256)
+3: (license: CC0)(language: en)(primary-lang: ru)
+4: (author-family: ALLcodeOCEAN)
+5: (concept-family: plankton)(layer: module)
+6: (interface:
+7:    (inputs: (user-action: key-press)(game-state: initial))
+8:    (outputs: (update-display: image-frame)(score: integer))
+9:    (preconditions: (system-state: running)(library-available: graphics)))
+10:   (postconditions: (display-updated: boolean)(score-non-decreasing: conditional)))
+11: (tests:
+12:    (run: pytest)(fixture-id: rocket-fixture-001)(assertion-id: display-updates-on-key))
+13: (size-bytes: 640)(mdl-length: 298)(cost-annotation: design-only)
+14: (trust-source: executable-test)(stake-claim: none-yet)(reputation: none-yet)
+15: (registry-entry-id: proto-rocket-003)(version-str: 2026-10-29)
+16: (provenance-branch: polish/borrow-research-2026-10-29)
