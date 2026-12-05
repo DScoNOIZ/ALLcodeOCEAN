@@ -20,12 +20,22 @@ Published as public domain (**CC0**).
 
 | Страница / Page | Аудитория / Audience |
 |---------------------|-----------------------|
-| `index.html` | Хаб / Hub |
+| `index.html` | Хаб / Hub (RU) |
 | `ru/vsem.html` | Всем / General readers |
 | `ru/specialistam.html` | Специалистам / Engineers |
 | `ru/uchenym.html` | Учёным / Scientists (E1–E10) |
 | `ru/filosofiya.html` | Философия / Philosophy |
 | `ru/limits.html` | Честные пределы / Honest limits |
+| `ru/glossary.html` | Глоссарий / Glossary |
+| `en/index.html` | EN-хаб / EN hub |
+| `en/for-everyone.html` | EN: всем / general readers |
+| `en/specialists.html` | EN: специалистам / engineers |
+| `en/scientists.html` | EN: учёным / scientists |
+| `en/philosophy.html` | EN: философия / philosophy |
+| `en/limits.html` | EN: пределы / limits |
+| `en/glossary.html` | EN: глоссарий / glossary |
+
+14 HTML-страниц: 7 RU + 7 EN / 14 HTML pages: 7 RU + 7 EN
 
 📚 Полный отчёт и скрипты экспериментов: `research/`  
 🤖 Отчёты агентов: `AGENT-REPORTS/`  
@@ -51,7 +61,7 @@ python3 -m http.server
 
 **🇷🇺**  
 Весь контент этого репозитория (документация, скиллы, код, отчёты) **генерируется и редактируется AI-агентами в реальном времени**.  
-Человек-автор **не может гарантировать** правильность, полноту, безопасность или пригодность لأي назначения.  
+Человек-автор **не может гарантировать** правильность, полноту, безопасность или пригодность для любого назначения.  
 **Использование на свой страх и риск.** Автор **не несет никакой ответственности** за любые последствия — включая потерю данных, нарушение безопасности, финансовые убытки, поломку оборудования или любые иные ущербы.  
 **Обязательно проверяйте и тестируйте всё перед использованием.**
 

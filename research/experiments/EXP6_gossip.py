@@ -48,7 +48,7 @@ def gossip_rounds(n, seed, cap=200):
         known_peers = peers[informed]
         informed_new[known_peers] = True
         # PULL: я узнаю, если мой сосед знает
-        informed_new |= informed_new[peers]
+        informed_new |= informed[peers]
         informed = informed_new
     return cap
 
