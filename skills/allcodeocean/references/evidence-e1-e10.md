@@ -9,7 +9,7 @@ Labels used in the report (`research/report.md:17-26`, attributed Russian quotes
 | E3 | Epistasis λ | λ=0,0.3 → correlation 1.0; λ=0.7 → 0.325±0.109; λ=1.0 → 0.178±0.068 | Conflict term is constructed against the target; failure is by design; useful only as a qualitative warning |
 | E4 | GDC sizing | N_s=2cκσ²/d²; at σ_M/d=4: 173.19 (c=z²≈2.71, κ=2); empirical N*=50-100 (factor 1.7-3.5) | Theory fits the assumed noise model, not software; fact-check unified c (was split-brain 196 vs 125.44) |
 | E5 | Kademlia model, b=64, k=20, 1000 lookups/network, seed 42 | n=10^9: 5.42±0.83 hops (max 8); ceil log2 n = 30 | Generative model, not a live network; hops ≠ latency; no churn/Sybil/eclipse; DHT is exact-key lookup, not semantic search |
-| E6 | Gossip push-pull (Karp 2000) | n=10^5: 11.37±0.48 rounds vs log3 n=10.48 (ratio 1.08) | Complete graph, no loss/async |
+| E6 | Gossip push-pull (Karp 2000) | n=10^5: 14.10±0.54 rounds vs log3 n=10.48 (ratio 1.35) | Complete graph, no loss/async |
 | E7 | CRDT monoid laws | 10000/10000 law checks; replicas 1000/1000 | Counters/sets only; code trees are harder |
 | E8 | Amdahl | p=0.99: S(1024)=91.2, S(∞)=100; p=0.95: 19.6→20 | Formula evaluation with arbitrary p, not an experiment |
 | E9 | CEGIS toy | synthesizes max(x,y)=ite(x<y,y,x); 1 iteration, 820 candidates; impossible without `<` | Framework demo only; no scaling evidence |

@@ -29,7 +29,7 @@
 | B13 | OPEN-DECISION | author | align "100+" with 47-item list; disclose AI/agent tooling |
 | B14 | OPEN-DECISION | author | address fragment license compatibility |
 | B15 | OPEN-DECISION | author | argue assembly vs on-the-fly LLM generation |
-| B16 | OPEN-DECISION | author | decide whether to fix EXP6 generation-mixing and republish 11.37±0.48 + gossip.svg |
+| B16 | FIXED (branch) | agent | none (branch fix: synchronous PULL, republished 14.10±0.54 + gossip.svg) |
 | D1 | FIXED (branch) | agent | none (branch fix) |
 | D2 | FIXED (branch) | agent | none (branch fix) |
 | D3 | FIXED (branch) | agent | none (branch fix) |
@@ -70,9 +70,9 @@
 | B13 | Literature claim: "100+ works", but the list has 47 items (1-40 external theory/mechanism sources, 41-47 internal working materials); sources include Wikipedia/GeeksforGeeks/blogs; no software-ecosystem analogues cited (see analogues.md). "Origin of materials" section does not say whether AI/agent tools were used (the repo contains an agent report board and role labels such as "Исполнитель: data_analyst") |
 | B14 | License compatibility of auto-assembled fragments (GPL/AGPL/MIT/proprietary) unaddressed; CC0 on the concept text does not license fragments |
 | B15 | Evolutionary core vs LLM synthesis: on benchmark studies Copilot beat GP (reported 85.2% vs 77.8% solved), and a 2025 PushGP vs GPT-4o comparison found no clear winner; the site does not argue why assembly beats on-the-fly generation |
-| B16 | `EXP6_gossip.py:51` push-pull generation mixing: `informed_new \|= informed_new[peers]` pulls from the same-round post-push state, so reported rounds (11.37±0.48 at n=10^5) are optimistic vs Karp's synchronous model. Same-seed synchronous control gives 14.10±0.54 at n=10^5 (~19% optimistic); mean/log3 n is 1.35, not 1.08. Fixing changes published numbers AND `assets/charts/gossip.svg` | OPEN-DECISION |
+| B16 | `EXP6_gossip.py:51` push-pull generation mixing: `informed_new \|= informed_new[peers]` pulled from the same-round post-push state, so reported rounds (11.37±0.48 at n=10^5) were optimistic vs Karp's synchronous model. FIXED on branch `fix/exp6-synchronous-gossip`: `informed_new \|= informed[peers]`; republished numbers 14.10±0.54 at n=10^5 (mean/log3 n 1.35, not 1.08), chart `assets/charts/gossip.svg` updated | FIXED (branch) |
 
-B16 — Status: OPEN-DECISION | Owner: author | Next action: decide whether to fix EXP6 generation-mixing and republish 11.37±0.48 + gossip.svg; chart `assets/charts/gossip.svg` must also be republished if the author chooses to fix; synchronous same-seed control: 14.10±0.54 at n=10^5 (~19% optimistic), mean/log3 n 1.35, not 1.08
+B16 — Status: FIXED (branch `fix/exp6-synchronous-gossip`) | Owner: agent | Next action: none on branch (orchestrator opens PR); republished 11.37±0.48 → 14.10±0.54 at n=10^5 (~19% optimism removed), mean/log3 n 1.08 → 1.35, `assets/charts/gossip.svg` updated
 
 ## C. Intentionally left as is
 - The "harmony" slogan ("Гармония: атомы, не кирпичи…") on index/uchenym/etc.: inserted deliberately in commit e7f8678 ("per operator articulation (constraints preserved)"). A first review pass wanted to remove it everywhere; after tracing history it was kept. Only the exact in-page duplicate was removed. Tone mismatch in disclaimer/science paragraphs is a suggestion, not a defect.
