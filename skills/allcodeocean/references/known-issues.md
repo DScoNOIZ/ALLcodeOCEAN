@@ -9,11 +9,11 @@
 | A3 | FIXED | agent | none (PR #2 merged) |
 | A4 | FIXED | agent | none (PR #2 merged) |
 | A5 | FIXED | agent | none (PR #2 merged) |
-| A6 | FIXED | agent | none (PR #2 merged) |
+| A6 | FIXED | agent | residual EN calque "Torrent-for-code" in the D7-kept sentence (`en/for-everyone.html:67`); wording is the author's call |
 | A7 | FIXED | agent | none (PR #2 merged) |
 | A8 | FIXED | agent | none (RU duplicates removed on branch) |
 | A9 | FIXED | agent | none (verified 2026-11-29: RU and EN glossaries each have 44 `<dt>` terms) |
-| A10 | PARTLY FIXED | agent | escalate residual org-name/path references to author |
+| A10 | PARTLY FIXED | agent | none in working tree; residual references only in git history (author decision: no rewrite) |
 | B1 | OPEN-DECISION | author | reframe E2 headline against real 10^20 space |
 | B2 | OPEN-DECISION | author | reframe E3/E10 built-in results |
 | B3 | OPEN-DECISION | author | relabel "proven" claims to their actual scope |
@@ -26,7 +26,7 @@
 | B10 | OPEN-DECISION | author | treat gossip updates/revocations as attack channel |
 | B11 | OPEN-DECISION | author | address reputation gaming and stake oracle |
 | B12 | OPEN-DECISION | author | distinguish program from code; substantiate scenario times |
-| B13 | OPEN-DECISION | author | align "100+" with 47-item list; disclose AI/agent tooling |
+| B13 | OPEN-DECISION | author | disclose AI/agent tooling (the "100+" count is gone: `ru/uchenym.html` says 47) |
 | B14 | OPEN-DECISION | author | address fragment license compatibility |
 | B15 | OPEN-DECISION | author | argue assembly vs on-the-fly LLM generation |
 | B16 | FIXED (branch) | agent | none (branch fix: synchronous PULL, republished 14.10±0.54 + gossip.svg) |
@@ -46,11 +46,11 @@
 | A3 | RU glossary typos: "клиентовwelcome", "Риissanена", "Пропускная способность / Пропускная способность (Throughput)" | FIXED (merged 2026-10-28, PR #2) |
 | A4 | Duplicate RU glossary entry "Колмогоровская сложность K(x)" (kept the version with citations) | FIXED (merged 2026-10-28, PR #2) |
 | A5 | Leaked internal line on scientist pages: "Справочно (факт-чек публикации): пакетов 50,5% / зависимостей 50,6%; ASCII-диапазоны токенов — 25,000-50,000 / 96-97% / 60-80% / 200-500 / ~80%." Added in commit 7575021 ("add missing numbers"); no other page or ledger entry references these numbers. Removed in RU and EN | FIXED (merged 2026-10-28, PR #2) |
-| A6 | Calque "Торрент-фо-код" → "Торрент для кода" (RU), "Torrent-for-code" → "A torrent for code" (EN) | FIXED (merged 2026-10-28, PR #2). Follow-up repetition resolved 2026-11-29 by operator decision (D7): one instance per language kept on the for-everyone pages; removed from the scientists/philosophy pages |
+| A6 | Calque "Торрент-фо-код" → "Торрент для кода" (RU), "Torrent-for-code" → "A torrent for code" (EN) | FIXED (merged 2026-10-28, PR #2). Follow-up repetition resolved 2026-11-29 by operator decision (D7): one instance per language kept on the for-everyone pages; removed from the scientists/philosophy pages. Residual 2026-12-05: the kept EN sentence still reads "Torrent-for-code" (calque; RU reads "Торрент для кода") — wording left to the author |
 | A7 | Nonsense word "нашихвов" in the harmony slogan → "швов" (guess; EN mirror says "stitches") | FIXED (merged 2026-10-28, PR #2; guess flagged) |
 | A8 | Same sentence repeated twice on one page (philosophy RU/EN) | FIXED: EN cleaned by PR #2; RU trailing duplicates removed 2026-11-29 (`ru/filosofiya.html:96`, `ru/uchenym.html:158`); first occurrence kept at `ru/filosofiya.html:45` |
 | A9 | RU/EN glossary parity (previously 44 vs 49) | FIXED: verified 2026-11-29 that `ru/glossary.html` and `en/glossary.html` each contain 44 `<dt>` terms (no parity gap in the current tree) |
-| A10 | Private file-system path in one ledger line of `OTCHETY/REPORT.md`: removed from the working tree on 2026-10-26. Git history still contains the old text (harmless local directory/user name; rewriting history is not recommended). Organization-name and private-wiki-path references remain in a few `OTCHETY/` files and in the two-date-chain sentence on the pages | PARTLY FIXED; remaining items OPEN-DECISION (note: `OTCHETY/` exists in git history, not in the public working tree) |
+| A10 | Private file-system path in one ledger line of `OTCHETY/REPORT.md` (historical board, git history only): removed from the working tree on 2026-10-26. Git history still contains the old text (harmless local directory/user name; rewriting history is not recommended). `OTCHETY/` is absent from the current working tree; grep (2026-12-05) finds no organization-name or private-wiki-path references in the HTML pages — the remaining two-date-chain wording (glossaries, publication-date sentences) is date-only | PARTLY FIXED; residual only in git history → OPEN-DECISION (author) |
 
 ## B. Content/logic problems (not changed; author's decision)
 | ID | Issue |
@@ -67,7 +67,7 @@
 | B10 | Gossip-pushed updates/revocations are themselves an attack channel (SolarWinds-style auto-update, false revocations) |
 | B11 | Citation-graph reputation is gameable (link farms); stake excludes hobbyists and needs an oracle for "maliciousness" |
 | B12 | Program ≠ code: payments, notifications, hosting, accounts, compliance are not fragments; scenario times ("minutes") unsubstantiated |
-| B13 | Literature claim: "100+ works", but the list has 47 items (1-40 external theory/mechanism sources, 41-47 internal working materials); sources include Wikipedia/GeeksforGeeks/blogs; no software-ecosystem analogues cited (see analogues.md). "Origin of materials" section does not say whether AI/agent tools were used (the repo contains an agent report board and role labels such as "Исполнитель: data_analyst") |
+| B13 | The "100+ works" count is no longer on the page: `ru/uchenym.html` (verified 2026-12-05) says 47 positions (1-40 external theory/mechanism sources, 41-47 internal working materials). Remaining: sources include Wikipedia/GeeksforGeeks/blogs; no software-ecosystem analogues cited (see analogues.md); "Origin of materials" section does not say whether AI/agent tools were used (the repo contains an agent report board and role labels such as "Исполнитель: data_analyst") |
 | B14 | License compatibility of auto-assembled fragments (GPL/AGPL/MIT/proprietary) unaddressed; CC0 on the concept text does not license fragments |
 | B15 | Evolutionary core vs LLM synthesis: on benchmark studies Copilot beat GP (reported 85.2% vs 77.8% solved), and a 2025 PushGP vs GPT-4o comparison found no clear winner; the site does not argue why assembly beats on-the-fly generation |
 | B16 | `EXP6_gossip.py:51` push-pull generation mixing: `informed_new \|= informed_new[peers]` pulled from the same-round post-push state, so reported rounds (11.37±0.48 at n=10^5) were optimistic vs Karp's synchronous model. FIXED on branch `fix/exp6-synchronous-gossip`: `informed_new \|= informed[peers]`; republished numbers 14.10±0.54 at n=10^5 (mean/log3 n 1.35, not 1.08), chart `assets/charts/gossip.svg` updated | FIXED (branch) |
