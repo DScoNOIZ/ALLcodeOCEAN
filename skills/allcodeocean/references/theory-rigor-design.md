@@ -50,7 +50,7 @@ Rows in schema order; `f`=fixtures, `t`=assertions, `x`=execution evidence, `st`
 - `link-ecosystem.md`: borrow map (meta-language at 37). `analogues.md`: 2026-10-29 addendum (deep-foundation, linksplatform, meta-language).
 - `known-issues.md`: A1-A8, B16, D1-D7; 2026-11-29 entry present.
 - `improvement-roadmap.md`: items 1-10 unannotated; checkboxes 16-21 all `[x]`; no frontmatter/OPEN split — GAP (citation not found in current repo). Frontmatter: `SKILL.md:1-6`.
-- `SKILL.md:4-5`: `last-verified: 2026-10-29`, `policy-version: 2`.
+- `SKILL.md:4-5`: `last-verified: 2026-11-29`, `policy-version: 2`.
 - Site: `sitemap.xml:4-57` (14 URLs, lastmod 5-57), `index.html:263`, `.gitignore:1-4` (`results/`, `__pycache__`).
 - Experiments: `_ga_core.py` (imported by `EXP2_GA.py:48`), EXP7 (`EXP7_crdt.py:30`, `N_REPLICAS = 3`), EXP8 (`EXP8_amdahl.py`, clean), `research/experiments/prototype/` (no root `prototype/`): 4 `.lino`, 4 `.sha256`, `fragment-register.txt`, `registry-prototype.py`; **four** fragments: demo-hello-world, cegis-max-xy, reminder-mom, rocket-mini-game (three at `6f112e1`).
 - Branch: `polish/borrow-research-2026-10-29`, local-only (remote: `master`, `sync/en-to-ru`), commit count and worktree state must be re-checked live before relying on this line (last verified: 8 commits ahead of `main`, clean at that check). No secrets; no push.

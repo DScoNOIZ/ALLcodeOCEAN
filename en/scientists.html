@@ -105,7 +105,7 @@
   <h2 class="section-title">The P2P layer: proven bounds</h2>
   <ul class="list">
     <li><strong>Kademlia [proven], O(log n).</strong> E5 (n=10⁹, k=20, 1000 lookups): mean 5.42 ± 0.83 hops, maximum 8 (the upper bound ceil log₂ n = 30).</li>
-    <li><strong>Gossip push-pull [proven], O(log n)</strong> [Karp et al., FOCS 2000]. E6: n=10⁵ → 11.37 ± 0.48 rounds at log₃ n = 10.48 (ratio 1.08 and shrinking as n grows).</li>
+    <li><strong>Gossip push-pull [proven], O(log n)</strong> [Karp et al., FOCS 2000]. E6: n=10⁵ → 14.10 ± 0.54 rounds at log₃ n = 10.48 (ratio 1.35 and shrinking as n grows).</li>
     <li><strong>CRDT [proven]</strong> [Shapiro et al., 2011]. A join-semilattice = a commutative idempotent monoid → eventual consistency. E7: 10,000/10,000 checks of commutativity/associativity/idempotence for GCounter, GSet, ORSet; 1000/1000 replica-convergence scenarios.</li>
     <li><strong>Amdahl [proven].</strong> E8: p=0.99 → S(1024)=91.2, the limit 100; the sequential part (coordination, verification) sets the ceiling of the speedup of distributed assembly.</li>
   </ul>
