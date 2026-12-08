@@ -50,7 +50,7 @@
 | A7 | Nonsense word "нашихвов" in the harmony slogan → "швов" (guess; EN mirror says "stitches") | FIXED (merged 2026-10-28, PR #2; guess flagged) |
 | A8 | Same sentence repeated twice on one page (philosophy RU/EN) | FIXED: EN cleaned by PR #2; RU trailing duplicates removed 2026-11-29 (`ru/filosofiya.html:96`, `ru/uchenym.html:158`); first occurrence kept at `ru/filosofiya.html:45` |
 | A9 | RU/EN glossary parity (previously 44 vs 49) | FIXED: verified 2026-11-29 that `ru/glossary.html` and `en/glossary.html` each contain 44 `<dt>` terms (no parity gap in the current tree) |
-| A10 | Private file-system path in one ledger line of `OTCHETY/REPORT.md` (historical board, git history only): removed from the working tree on 2026-10-26. Git history still contains the old text (harmless local directory/user name; rewriting history is not recommended). `OTCHETY/` is absent from the current working tree; grep (2026-12-05) finds no organization-name or private-wiki-path references in the HTML pages — the remaining two-date-chain wording (glossaries, publication-date sentences) is date-only | PARTLY FIXED; residual only in git history → OPEN-DECISION (author) |
+| A10 | Private file-system path in one line of a retired agent ledger (git history only): removed from the working tree on 2026-10-26. Git history still contains the old text (harmless local directory/user name; rewriting history is not recommended). Grep (2026-12-05) finds no organization-name or private-wiki-path references in the HTML pages — the remaining two-date-chain wording (glossaries, publication-date sentences) is date-only | PARTLY FIXED; residual only in git history → OPEN-DECISION (author) |
 
 ## B. Content/logic problems (not changed; author's decision)
 | ID | Issue |

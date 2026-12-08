@@ -17,7 +17,7 @@ When the Russian core is ready for translation, this section will be updated.
 
 - **Impersonal public voice**: no first-person private infrastructure, paths, organization names or codenames on public surfaces.
 - **Honesty markers**: evidence labels [ДОКАЗАНО]/[ПРАВДОПОДОБНО]/[НЕВОЗМОЖНО]; estimates are hedged; a limits page exists. Do not strengthen claims.
-- **Fact-check discipline**: numbers are traced on the agent board (`AGENT-REPORTS/REPORT.md`). If you change a number, update the report/board. The historical `OTCHETY/FACTCHECK-LEDGER.md` exists only in git history and is not in the working tree. (Language policy above applies.)
+- **Fact-check discipline**: numbers are traced on the agent board (`AGENT-REPORTS/REPORT.md`). If you change a number, update the report/board. (Language policy above applies.)
 - **Board etiquette**: record intent before editing site prose; one line per action in logs; never rewrite past entries.
 - **Commit style**: `type(scope): summary` (feat/fix/docs; scopes content, legal, privacy, factcheck, site, i18n, board).
 - **Static site**: no build, no JS deps; keep CSS in `assets/style.css`; validate tag balance and links after edits.

@@ -22,7 +22,6 @@ Verified against the working tree on 2026-12-05 (branch `fix/exp6-synchronous-go
 
 ## Historical (git history only, not in the working tree)
 
-- `OTCHETY/` — the earlier agent board (`README.md`, `REPORT.md`, `FACTCHECK-LEDGER.md`, fact-check waves, audits). Replaced by `AGENT-REPORTS/`; old files are preserved in git history only.
 - `drafts/sci-fi-ancestors.ru.md` — draft on science-fiction ancestors of the idea; git history only.
 
 Pipeline origin: the repo was produced by an agent board (BOOTSTRAP, FC-A..D, F1-F3, SEO, WIKI, CONSOL, STYLE, GATES, DOMAIN-PASS, ANONYMITY, CONTINUOUS) under operator directives. See conventions.md.
